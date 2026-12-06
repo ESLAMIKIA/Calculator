@@ -1,6 +1,3 @@
-Simple Calculator App 📱➕➖✖️➗
-
-This is a basic calculator app developed using Kotlin and Android Studio.
 
 📥 Download APK
 ----------------------------------------------------------
