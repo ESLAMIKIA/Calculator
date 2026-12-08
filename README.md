@@ -1,4 +1,4 @@
-this is a basic calculator
+
 📥 Download APK
 ----------------------------------------------------------
 [![Download APK](https://img.shields.io/badge/Download-APK-blue.svg)](https://github.com/ESLAMIKIA/Calculator-APK/releases/download/Calculator/app-release.apk)
